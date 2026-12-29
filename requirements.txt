@@ -1,0 +1,5 @@
+# Pin versions you actually used: run `pip freeze | grep <name>` in Colab and paste here.
+google-genai
+google-cloud-bigquery
+pandas
+pytest
