@@ -1,4 +1,4 @@
-# CIS 4680 — <Your Name>
+# CIS 4680 — Koohikamali
 
 AI-Augmented Business Analytics · Cal Poly Pomona · Spring 2027
 
